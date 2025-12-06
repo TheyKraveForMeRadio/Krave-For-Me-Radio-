@@ -1,0 +1,8 @@
+{
+  "name": "tkfm-pro-site",
+  "version": "1.0.0",
+  "description": "TKFM Pro site with Live365 and Pro FX",
+  "dependencies": {
+    "stripe": "^14.0.0"
+  }
+}

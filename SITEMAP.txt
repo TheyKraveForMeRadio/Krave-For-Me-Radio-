@@ -1,0 +1,1 @@
+index.html\nartist-spotlight.html\nnetlify.toml\npackage.json\nassets/pro-bg.jpg\nstyles/pro-fx.css\npublic/js/pro-fx.js\npublic/svg/watermark.svg\npublic/artists/lt-slime.jpg\npublic/artists/kargo-ken.jpg\npublic/artists/savage-butta.jpg\npublic/mixtapes/vol1.jpg

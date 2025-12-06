@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <defs>
+    <linearGradient id="g" x1="0" x2="1">
+      <stop offset="0" stop-color="#ff2bcf"/>
+      <stop offset="1" stop-color="#00eaff"/>
+    </linearGradient>
+  </defs>
+  <circle cx="100" cy="100" r="96" fill="none" stroke="url(#g)" stroke-width="6" opacity="0.85"/>
+  <text x="50%" y="52%" font-family="Inter, sans-serif" font-weight="700" font-size="28" fill="#fff" text-anchor="middle" dominant-baseline="middle" opacity="0.95">TKFM</text>
+</svg>

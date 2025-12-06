@@ -1,0 +1,45 @@
+:root{
+  --neon-pink: #ff2bcf;
+  --neon-blue: #00eaff;
+  --bg-dark: #060014;
+  --glass: rgba(255,255,255,0.04);
+  --card-bg: linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));
+}
+
+*{box-sizing:border-box}
+html,body{height:100%;margin:0}
+body{
+  background: radial-gradient(1200px 600px at 10% 10%, rgba(255,43,152,0.05), transparent),
+              radial-gradient(1000px 500px at 90% 90%, rgba(0,234,255,0.03), transparent),
+              var(--bg-dark);
+  color:#fff;
+  font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+  -webkit-font-smoothing:antialiased;
+  -moz-osx-font-smoothing:grayscale;
+  overflow-x:hidden;
+}
+
+ FLOATING LAYERS ** particle canvas sits behind hero ** watermark (floating, subtle) ** watermark hover + hide control ** floating player ** audio visualizer canvas inside player ** cards
+.neon-btn{display:inline-block; padding:10px 16px; border-radius:10px; background:linear-gradient(90deg,var(--neon-pink),#a200ff);
+  color:#fff; font-weight:700; border: none; box-shadow:0 6px 24px rgba(255,43,152,0.15); cursor:pointer; transition:transform .15s ease, box-shadow .15s;}
+.neon-btn:active{transform:translateY(1px)}
+
+
+.grid{display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:18px; margin-top:28px;}
+.neon-card{padding:18px; border-radius:12px; background:var(--card-bg); border:1px solid rgba(255,0,255,0.06); transition:transform .18s ease, box-shadow .18s;}
+.neon-card:hover{transform:translateY(-6px); box-shadow:0 20px 50px rgba(0,0,0,0.6), 0 0 40px rgba(255,43,152,0.06)}
+
+
+[data-parallax]{transform:translateY(0); transition:transform .6s cubic-bezier(.2,.9,.3,1)}
+
+
+@media (max-width:640px){
+  .hero-wrap{padding:3.5rem 1rem}
+  .watermark{display:none}
+  .fp-panel{right:1rem; left:1rem; width:auto}
+}
+
+
+@media (prefers-reduced-motion:reduce){
+  .hero-title, .neon-card, .fp-btn{transition:none}
+}
